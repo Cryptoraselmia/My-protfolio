@@ -208,6 +208,124 @@
       .reveal { opacity: 1; transform: none; }
     }
   </style>
+
+  <!-- Muse design enhancements: premium polish layer (additive, preserves original design) -->
+  <style id="muse-design-enhancements">
+    /* muse-premium-polish-v1 */
+    html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    body { letter-spacing: -0.011em; }
+    ::selection { background: #4F8CFF; color: #fff; }
+    html.light ::selection { background: #2563EB; color: #fff; }
+
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #4F8CFF, #8B7BFF, #C084FC);
+      border-radius: 999px; border: 2px solid #070707;
+    }
+    html.light ::-webkit-scrollbar-thumb { border-color: #F1F5F9; }
+    html { scrollbar-width: thin; scrollbar-color: #8B7BFF transparent; }
+
+    :focus-visible { outline: 2px solid #8B7BFF; outline-offset: 3px; border-radius: 6px; }
+    a, button, input, textarea { -webkit-tap-highlight-color: transparent; }
+    input:focus, textarea:focus { box-shadow: 0 0 0 3px rgba(139,123,255,.22); }
+
+    section[id] { scroll-margin-top: 96px; }
+    @media (min-width: 1024px) {
+      section[id]:not(#home) { padding-top: clamp(5.5rem, 9vw, 7rem); padding-bottom: clamp(5.5rem, 9vw, 7rem); }
+    }
+
+    h1, h2 { text-wrap: balance; }
+    section[id] h2 { letter-spacing: -0.025em; }
+    section[id] p { text-wrap: pretty; }
+
+    /* Hero: layered gradient glow + glass sheen */
+    #home::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+      background:
+        radial-gradient(560px 320px at 12% 8%, rgba(79,140,255,.20), transparent 65%),
+        radial-gradient(520px 300px at 88% 18%, rgba(192,132,252,.16), transparent 65%),
+        radial-gradient(700px 420px at 50% 110%, rgba(139,123,255,.12), transparent 70%);
+    }
+    html.light #home::before {
+      background:
+        radial-gradient(560px 320px at 12% 8%, rgba(37,99,235,.12), transparent 65%),
+        radial-gradient(520px 300px at 88% 18%, rgba(147,51,234,.10), transparent 65%);
+    }
+    #home > div { position: relative; z-index: 1; }
+    #home h1 .text-gradient {
+      background-size: 180% 180%;
+      animation: muse-gradient-shift 7s ease-in-out infinite alternate;
+      filter: drop-shadow(0 6px 22px rgba(79,140,255,.28));
+    }
+    @keyframes muse-gradient-shift { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+    #heroAskForm > div {
+      box-shadow: 0 18px 44px -16px rgba(79,140,255,.45), 0 4px 14px -6px rgba(0,0,0,.5);
+      backdrop-filter: blur(14px) saturate(150%); -webkit-backdrop-filter: blur(14px) saturate(150%);
+    }
+
+    /* Header glass */
+    header#navbar {
+      backdrop-filter: blur(18px) saturate(160%); -webkit-backdrop-filter: blur(18px) saturate(160%);
+      box-shadow: 0 10px 34px -14px rgba(0,0,0,.55);
+    }
+    header#navbar nav a { transition: color .25s ease, background-color .25s ease, transform .25s ease; }
+    header#navbar nav a:hover { background-color: rgba(139,123,255,.14); transform: translateY(-1px); }
+
+    /* Cards: soft depth + hover lift */
+    #projects article, #gallery figure, #expertise .reveal, #services .reveal,
+    #about .grid .p-4 {
+      box-shadow: 0 18px 42px -20px rgba(0,0,0,.62), 0 2px 8px -2px rgba(0,0,0,.35);
+      transition: transform .45s cubic-bezier(.22,.68,0,1.12), box-shadow .45s ease, border-color .35s ease;
+      will-change: transform;
+    }
+    #projects article:hover, #gallery figure:hover, #expertise .reveal:hover, #services .reveal:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 30px 56px -22px rgba(79,140,255,.38), 0 10px 22px -10px rgba(0,0,0,.5);
+      border-color: rgba(139,123,255,.48);
+    }
+    html.light #projects article, html.light #gallery figure,
+    html.light #expertise .reveal, html.light #services .reveal, html.light #about .grid .p-4 {
+      box-shadow: 0 16px 36px -20px rgba(15,23,42,.22), 0 2px 8px -2px rgba(15,23,42,.08);
+    }
+    html.light #projects article:hover, html.light #gallery figure:hover,
+    html.light #expertise .reveal:hover, html.light #services .reveal:hover {
+      box-shadow: 0 26px 48px -22px rgba(37,99,235,.28), 0 8px 20px -10px rgba(15,23,42,.16);
+    }
+
+    /* Images: rounded, gentle zoom containment */
+    #gallery figure img, #projects article img { transition: transform .8s cubic-bezier(.22,.68,0,1); }
+    #gallery figure, #projects article, #about .rounded-3xl { border-radius: 1.5rem; }
+
+    /* Primary buttons: gradient + lift (layers over existing bg colour) */
+    a.bg-\[\#4F8CFF\], button.bg-\[\#4F8CFF\] {
+      background-image: linear-gradient(135deg, #4F8CFF 0%, #8B7BFF 58%, #C084FC 130%);
+      box-shadow: 0 14px 30px -10px rgba(79,140,255,.55);
+      transition: transform .3s ease, box-shadow .3s ease, filter .3s ease;
+    }
+    a.bg-\[\#4F8CFF\]:hover, button.bg-\[\#4F8CFF\]:hover {
+      transform: translateY(-2px); filter: brightness(1.06);
+      box-shadow: 0 20px 38px -12px rgba(139,123,255,.6);
+    }
+    a.bg-\[\#4F8CFF\]:active, button.bg-\[\#4F8CFF\]:active { transform: translateY(0); }
+
+    footer { background-image: linear-gradient(180deg, transparent, rgba(139,123,255,.05)); }
+
+    /* Additive scroll reveal for headings not already covered by .reveal */
+    .muse-reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.22,.68,0,1); }
+    .muse-reveal.muse-visible { opacity: 1; transform: none; }
+
+    @media (max-width: 640px) {
+      section[id] { scroll-margin-top: 84px; }
+      #home h1 { font-size: clamp(2.35rem, 11vw, 2.7rem); }
+      #projects article:hover, #gallery figure:hover, #expertise .reveal:hover, #services .reveal:hover { transform: none; }
+      body { letter-spacing: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #home h1 .text-gradient { animation: none; }
+      .muse-reveal { opacity: 1; transform: none; transition: none; }
+      #projects article, #gallery figure, #expertise .reveal, #services .reveal { transition: none; }
+    }
+  </style>
 </head>
 <body class="bg-[#070707] text-[#F5F5F5] selection:bg-[#4F8CFF]/20 selection:text-[#4F8CFF] transition-colors duration-300 font-sans min-h-screen overflow-x-hidden">
 
@@ -1037,6 +1155,30 @@
         btn.textContent = 'Send Message';
       }
     });
+  </script>
+
+  <!-- Muse design enhancements: additive scroll reveal for section headings -->
+  <script id="muse-design-enhancements-script">
+    (function () {
+      try {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var targets = Array.prototype.slice.call(document.querySelectorAll('section[id] h2')).filter(function (el) {
+          return !el.classList.contains('reveal') && !el.closest('.reveal');
+        });
+        if (!targets.length) return;
+        targets.forEach(function (el, i) { el.classList.add('muse-reveal'); el.style.transitionDelay = ((i % 3) * 70) + 'ms'; });
+        if (!('IntersectionObserver' in window)) {
+          targets.forEach(function (el) { el.classList.add('muse-visible'); });
+          return;
+        }
+        var museIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('muse-visible'); museIO.unobserve(e.target); }
+          });
+        }, { threshold: 0.15 });
+        targets.forEach(function (el) { museIO.observe(el); });
+      } catch (err) { /* enhancements are optional; original page behaviour is unchanged */ }
+    })();
   </script>
 </body>
 </html>
