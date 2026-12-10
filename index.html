@@ -7,9 +7,9 @@
   <meta name="description" content="Rasel Mia — AI Content & Automation Specialist and Digital Marketing Expert from Bangladesh. Turning ideas into AI-powered digital experiences and marketing solutions.">
   <meta property="og:title" content="Rasel Mia — AI Content & Automation Specialist">
   <meta property="og:description" content="Turning ideas into AI-powered digital experiences & marketing solutions.">
-  <meta property="og:image" content="assets/photos/rasel-studio.jpg">
+  <meta property="og:image" content="assets/ai/ai-visual.jpg">
   <meta name="theme-color" content="#070707">
-  <link rel="icon" href="assets/rasel-mia.jpeg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237C3AED'/%3E%3Cstop offset='.55' stop-color='%23D946EF'/%3E%3Cstop offset='1' stop-color='%23F59E0B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='800' fill='white' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 
   <!-- Google Fonts: Syne (display), Plus Jakarta Sans (body), JetBrains Mono, Hind Siliguri (Bangla) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -546,9 +546,7 @@
   <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#070707]/85 backdrop-blur-md border-b border-white/[0.08] py-3.5 shadow-xl shadow-black/40">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
       <a href="#home" class="flex items-center gap-3 group focus:outline-none">
-        <div class="relative w-9 h-9 rounded-full overflow-hidden border border-[#4F8CFF]/40 shadow-md shadow-[#4F8CFF]/20 bg-[#101010]">
-          <img src="assets/rasel-mia.jpeg" alt="Rasel Mia" class="w-full h-full object-cover" />
-        </div>
+        <div class="relative w-9 h-9 rounded-full overflow-hidden border border-fuchsia-400/50 shadow-md shadow-fuchsia-500/25 bg-gradient-to-br from-violet-600 via-fuchsia-600 to-amber-500 flex items-center justify-center"><span class="font-display font-extrabold text-white text-base leading-none">R</span></div>
         <div class="flex flex-col">
           <span class="text-sm font-bold text-white group-hover:text-[#4F8CFF] transition-colors">Rasel Mia</span>
           <span class="text-[10px] text-zinc-400 font-mono tracking-tight hidden sm:inline-block">AI & Digital Marketing</span>
@@ -657,35 +655,65 @@
           </div>
         </div>
 
-        <!-- Portrait composition -->
+        <!-- AI Command Center panel -->
         <div class="lg:col-span-5">
-          <div class="relative mx-auto w-[78%] sm:w-[62%] lg:w-full max-w-sm">
-            <div class="absolute -inset-6 rounded-[2.5rem] bg-gradient-to-br from-[#4F8CFF]/30 via-[#8B7BFF]/20 to-[#C084FC]/30 blur-3xl"></div>
+          <div class="relative mx-auto w-[92%] sm:w-[78%] lg:w-full max-w-md">
+            <div class="absolute -inset-6 rounded-[2.5rem] bg-gradient-to-br from-violet-600/35 via-fuchsia-600/25 to-amber-500/30 blur-3xl"></div>
             <div class="relative p-[2px] rounded-[2rem] glow-ring">
-              <div class="relative aspect-[9/14] rounded-[calc(2rem-2px)] overflow-hidden bg-[#0c0c0e]">
-                <img src="assets/photos/rasel-studio.jpg" alt="Rasel Mia — portrait" class="w-full h-full object-cover object-[50%_35%]" fetchpriority="high" />
-                <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/80 to-transparent"></div>
-                <div class="on-media absolute bottom-4 left-4 right-4 flex items-end justify-between">
+              <div class="relative rounded-[calc(2rem-2px)] overflow-hidden bg-[#0a0a10]">
+                <!-- terminal header -->
+                <div class="flex items-center gap-2 px-5 py-3.5 border-b border-white/[0.07] bg-white/[0.02]">
+                  <span class="w-3 h-3 rounded-full bg-rose-500/90"></span>
+                  <span class="w-3 h-3 rounded-full bg-amber-400/90"></span>
+                  <span class="w-3 h-3 rounded-full bg-emerald-400/90"></span>
+                  <span class="ml-2 text-[11px] font-mono text-zinc-400">rasel@ai-studio — command center</span>
+                  <span class="ml-auto flex items-center gap-1.5 text-[10px] font-mono text-emerald-400"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>LIVE</span>
+                </div>
+                <!-- typing line -->
+                <div class="px-5 pt-5 pb-4 font-mono text-[13px] sm:text-sm leading-relaxed">
+                  <div class="text-zinc-500">// I don't just use AI — I engineer systems with it</div>
+                  <div class="mt-2 text-zinc-300"><span class="text-fuchsia-400">&gt;</span> <span id="aiTypeLine" class="text-white"></span><span class="ai-caret"></span></div>
+                  <div class="mt-2 text-emerald-400/90" id="aiTypeResult">✓ system ready — content pipeline online</div>
+                </div>
+                <!-- skill bars -->
+                <div class="px-5 pb-5 space-y-3.5">
                   <div>
-                    <div class="font-display text-lg font-bold text-white">Rasel Mia</div>
-                    <div class="text-[11px] font-mono text-zinc-300">AI Creator • Marketer</div>
+                    <div class="flex justify-between text-[11px] font-mono text-zinc-400"><span>Prompt Engineering</span><span class="text-white">95%</span></div>
+                    <div class="mt-1 h-1.5 rounded-full bg-white/[0.07] overflow-hidden"><div class="skill-bar h-full rounded-full bg-gradient-to-r from-violet-500 to-fuchsia-500" data-w="95"></div></div>
                   </div>
-                  <span class="text-[11px] font-mono font-bold text-[#4F8CFF]">Bangladesh</span>
+                  <div>
+                    <div class="flex justify-between text-[11px] font-mono text-zinc-400"><span>Generative Video &amp; Visuals</span><span class="text-white">92%</span></div>
+                    <div class="mt-1 h-1.5 rounded-full bg-white/[0.07] overflow-hidden"><div class="skill-bar h-full rounded-full bg-gradient-to-r from-fuchsia-500 to-rose-500" data-w="92"></div></div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between text-[11px] font-mono text-zinc-400"><span>Automation &amp; AI Agents</span><span class="text-white">90%</span></div>
+                    <div class="mt-1 h-1.5 rounded-full bg-white/[0.07] overflow-hidden"><div class="skill-bar h-full rounded-full bg-gradient-to-r from-rose-500 to-amber-500" data-w="90"></div></div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between text-[11px] font-mono text-zinc-400"><span>AI Marketing Systems</span><span class="text-white">94%</span></div>
+                    <div class="mt-1 h-1.5 rounded-full bg-white/[0.07] overflow-hidden"><div class="skill-bar h-full rounded-full bg-gradient-to-r from-amber-500 to-yellow-400" data-w="94"></div></div>
+                  </div>
+                </div>
+                <!-- identity bar -->
+                <div class="flex items-end justify-between px-5 py-4 border-t border-white/[0.07] bg-gradient-to-r from-violet-600/15 via-fuchsia-600/10 to-amber-500/15">
+                  <div>
+                    <div class="font-display text-lg font-bold text-white leading-tight">Rasel Mia</div>
+                    <div class="text-[11px] font-mono text-zinc-300">AI Creator • Marketer • Automation Builder</div>
+                  </div>
+                  <span class="text-[11px] font-mono font-bold text-amber-400">Bangladesh</span>
                 </div>
               </div>
             </div>
 
-            <!-- Floating secondary photo -->
-            <div class="float-slow absolute -left-10 sm:-left-16 top-10 w-24 sm:w-32 rotate-[-6deg] rounded-2xl overflow-hidden border-2 border-white/20 shadow-2xl shadow-black/60">
-              <img src="assets/photos/rasel-outdoor.jpg" alt="Rasel Mia outdoors" class="w-full aspect-[3/4] object-cover object-top" />
-            </div>
-
             <!-- Floating chips -->
-            <div class="float-slower on-media absolute -right-4 sm:-right-10 top-1/3 px-3 py-2 rounded-xl bg-[#070709]/80 backdrop-blur-md border border-white/[0.12] shadow-xl text-[11px] font-mono text-white flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-[#4F8CFF]"></span> Prompt Engineering
+            <div class="float-slower on-media absolute -right-3 sm:-right-8 top-16 px-3 py-2 rounded-xl bg-[#070709]/85 backdrop-blur-md border border-white/[0.12] shadow-xl text-[11px] font-mono text-white flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-fuchsia-400"></span> Prompt Engineering
             </div>
-            <div class="float-slow on-media absolute -left-4 sm:-left-8 bottom-24 px-3 py-2 rounded-xl bg-[#070709]/80 backdrop-blur-md border border-white/[0.12] shadow-xl text-[11px] font-mono text-white flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-[#C084FC]"></span> AI Automation
+            <div class="float-slow on-media absolute -left-3 sm:-left-8 bottom-32 px-3 py-2 rounded-xl bg-[#070709]/85 backdrop-blur-md border border-white/[0.12] shadow-xl text-[11px] font-mono text-white flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span> AI Automation
+            </div>
+            <div class="float-slower on-media absolute -left-2 sm:-left-6 top-40 px-3 py-2 rounded-xl bg-[#070709]/85 backdrop-blur-md border border-white/[0.12] shadow-xl text-[11px] font-mono text-white flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Daily AI Videos
             </div>
           </div>
         </div>
@@ -884,7 +912,7 @@
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-5xl mx-auto">
-        <!-- Reel 1 -->
+        <!-- SHOWREEL-CARD-1-START -->
         <div class="reveal space-y-3">
           <div class="reel-card group relative mx-auto w-full max-w-[300px] aspect-[9/16] rounded-[2rem] overflow-hidden border-4 border-white/10 shadow-2xl shadow-fuchsia-500/10 cursor-pointer bg-gradient-to-br from-violet-600 via-fuchsia-600 to-amber-500" data-reel="https://www.facebook.com/reel/1940790960614047/" role="button" aria-label="কিবোর্ডের ৭টি শর্টকাট ভিডিও চালান">
             <div class="absolute inset-0 flex flex-col items-center justify-between p-6 text-center">
@@ -903,9 +931,10 @@
           </div>
           <p class="text-center text-xs text-zinc-400">প্রতিটা শর্টকাট স্ক্রিনে করে দেখানো হয়েছে</p>
           <p class="text-center"><a href="https://www.facebook.com/reel/1940790960614047/" target="_blank" rel="noopener" class="text-xs font-semibold text-fuchsia-400 hover:text-fuchsia-300">Facebook-এ দেখুন ↗</a></p>
+          <!-- SHOWREEL-CARD-1-END -->
         </div>
 
-        <!-- Reel 2 -->
+        <!-- SHOWREEL-CARD-2-START -->
         <div class="reveal space-y-3">
           <div class="reel-card group relative mx-auto w-full max-w-[300px] aspect-[9/16] rounded-[2rem] overflow-hidden border-4 border-white/10 shadow-2xl shadow-fuchsia-500/10 cursor-pointer bg-gradient-to-br from-fuchsia-600 via-rose-500 to-amber-500" data-reel="https://www.facebook.com/reel/1810536134412000/" role="button" aria-label="ChatGPT দিয়ে CV বানানোর ভিডিও চালান">
             <div class="absolute inset-0 flex flex-col items-center justify-between p-6 text-center">
@@ -924,9 +953,10 @@
           </div>
           <p class="text-center text-xs text-zinc-400">৫ মিনিটে CV — ধাপে ধাপে ফোনের স্ক্রিনে</p>
           <p class="text-center"><a href="https://www.facebook.com/reel/1810536134412000/" target="_blank" rel="noopener" class="text-xs font-semibold text-fuchsia-400 hover:text-fuchsia-300">Facebook-এ দেখুন ↗</a></p>
+          <!-- SHOWREEL-CARD-2-END -->
         </div>
 
-        <!-- Reel 3 -->
+        <!-- SHOWREEL-CARD-3-START -->
         <div class="reveal space-y-3">
           <div class="reel-card group relative mx-auto w-full max-w-[300px] aspect-[9/16] rounded-[2rem] overflow-hidden border-4 border-white/10 shadow-2xl shadow-fuchsia-500/10 cursor-pointer bg-gradient-to-br from-blue-600 via-violet-600 to-fuchsia-600" data-reel="https://www.facebook.com/reel/993469866826511/" role="button" aria-label="WhatsApp ফিশিং মেসেজ চেনার ভিডিও চালান">
             <div class="absolute inset-0 flex flex-col items-center justify-between p-6 text-center">
@@ -945,6 +975,7 @@
           </div>
           <p class="text-center text-xs text-zinc-400">ভুয়া লিংক, OTP চাওয়া — সব চিনে নিন</p>
           <p class="text-center"><a href="https://www.facebook.com/reel/993469866826511/" target="_blank" rel="noopener" class="text-xs font-semibold text-fuchsia-400 hover:text-fuchsia-300">Facebook-এ দেখুন ↗</a></p>
+          <!-- SHOWREEL-CARD-3-END -->
         </div>
       </div>
 
@@ -1004,27 +1035,71 @@
     </div>
   </section>
 
-  <!-- Gallery Section -->
-  <section id="gallery" class="relative z-10 py-24 px-4 sm:px-6 lg:px-8 border-t border-white/[0.06]">
+  <!-- AI Knowledge Section -->
+  <section id="ai-knowledge" class="relative z-10 py-24 px-4 sm:px-6 lg:px-8 border-t border-white/[0.06]">
     <div class="max-w-7xl mx-auto space-y-12">
       <div class="text-center max-w-2xl mx-auto space-y-3 reveal">
-        <p class="text-xs font-mono uppercase tracking-[0.3em] text-[#4F8CFF]">Beyond the screen</p>
-        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">Where the ideas come from</h2>
-        <p class="text-sm text-zinc-400">Sunsets, summits and fresh air — the moments that keep my creativity sharp.</p>
+        <p class="text-xs font-mono uppercase tracking-[0.3em] text-fuchsia-400">AI সম্পর্কে আমার জ্ঞান</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">What I Actually Know About <span class="text-gradient">AI</span></h2>
+        <p class="text-sm text-zinc-400">Not surface-level tool usage — engineered systems, tested daily on my own pages before they ever reach a client.</p>
       </div>
-      <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-        <figure class="reveal relative rounded-2xl overflow-hidden border border-white/[0.08] group">
-          <img src="assets/photos/rasel-sunset.jpg" alt="Rasel Mia watching the sunset on the beach" loading="lazy" class="w-full aspect-[3/4] object-cover group-hover:scale-105 transition-transform duration-700" />
-          <figcaption class="on-media absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/80 to-transparent text-xs font-mono text-white">Golden hour · Sea beach</figcaption>
-        </figure>
-        <figure class="reveal relative rounded-2xl overflow-hidden border border-white/[0.08] group">
-          <img src="assets/photos/rasel-summit.jpg" alt="Rasel Mia with arms wide open on a hilltop viewpoint" loading="lazy" class="w-full aspect-[3/4] object-cover group-hover:scale-105 transition-transform duration-700" />
-          <figcaption class="on-media absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/80 to-transparent text-xs font-mono text-white">On top of the hills</figcaption>
-        </figure>
-        <figure class="reveal relative col-span-2 lg:col-span-1 rounded-2xl overflow-hidden border border-white/[0.08] group">
-          <img src="assets/photos/rasel-outdoor.jpg" alt="Rasel Mia in a blue polo outdoors" loading="lazy" class="w-full aspect-[16/10] lg:aspect-[3/4] object-cover object-[50%_25%] group-hover:scale-105 transition-transform duration-700" />
-          <figcaption class="on-media absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/80 to-transparent text-xs font-mono text-white">Exploring Bangladesh</figcaption>
-        </figure>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <article class="reveal ai-card group relative rounded-3xl p-7 bg-[#0c0c12] border border-white/[0.08] overflow-hidden">
+          <div class="absolute -top-16 -right-16 w-44 h-44 rounded-full bg-violet-600/25 blur-3xl group-hover:bg-violet-600/40 transition-colors"></div>
+          <div class="relative space-y-3">
+            <div class="text-2xl">🧠</div>
+            <h3 class="font-display text-xl font-bold text-white">Prompt Engineering Systems</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">I design multi-turn system prompts, role frameworks and context architectures that make ChatGPT, Claude and Gemini produce consistent, on-brand output — not random one-off answers. 100+ frameworks engineered and tested.</p>
+            <p class="text-sm text-fuchsia-300" style="font-family:'Hind Siliguri',sans-serif">সহজ কথায়: AI-কে ঠিকভাবে নির্দেশ দিয়ে প্রতিবার মানসম্মত কাজ বের করে আনি।</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">System prompts</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">Chain-of-thought</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">Context design</span>
+            </div>
+          </div>
+        </article>
+        <article class="reveal ai-card group relative rounded-3xl p-7 bg-[#0c0c12] border border-white/[0.08] overflow-hidden">
+          <div class="absolute -top-16 -right-16 w-44 h-44 rounded-full bg-fuchsia-600/25 blur-3xl group-hover:bg-fuchsia-600/40 transition-colors"></div>
+          <div class="relative space-y-3">
+            <div class="text-2xl">🎬</div>
+            <h3 class="font-display text-xl font-bold text-white">Generative Video Pipelines</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">From script to published Reel: Bangla voiceover, motion graphics, synced sound design and scheduled publishing. I run a daily AI video pipeline on my own page — every technique is proven in public first.</p>
+            <p class="text-sm text-fuchsia-300" style="font-family:'Hind Siliguri',sans-serif">সহজ কথায়: প্রতিদিন নিজের পেজে ভিডিও বানিয়ে প্রকাশ করি — প্রমাণিত পদ্ধতিতেই কাজ করি।</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">Kling AI</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">Runway</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">Motion graphics</span>
+            </div>
+          </div>
+        </article>
+        <article class="reveal ai-card group relative rounded-3xl p-7 bg-[#0c0c12] border border-white/[0.08] overflow-hidden">
+          <div class="absolute -top-16 -right-16 w-44 h-44 rounded-full bg-amber-500/25 blur-3xl group-hover:bg-amber-500/40 transition-colors"></div>
+          <div class="relative space-y-3">
+            <div class="text-2xl">🤖</div>
+            <h3 class="font-display text-xl font-bold text-white">Automation &amp; AI Agents</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">No-code automation pipes with Make.com and Zapier connecting social channels, lead funnels and databases — plus AI agents that research, draft, schedule and reply while you sleep.</p>
+            <p class="text-sm text-fuchsia-300" style="font-family:'Hind Siliguri',sans-serif">সহজ কথায়: আপনার ব্যবসার পুনরাবৃত্ত কাজগুলো অটোমেটিক সিস্টেমে চালিয়ে দিই।</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">Make.com</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">Zapier</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">AI agents</span>
+            </div>
+          </div>
+        </article>
+        <article class="reveal ai-card group relative rounded-3xl p-7 bg-[#0c0c12] border border-white/[0.08] overflow-hidden">
+          <div class="absolute -top-16 -right-16 w-44 h-44 rounded-full bg-rose-500/25 blur-3xl group-hover:bg-rose-500/40 transition-colors"></div>
+          <div class="relative space-y-3">
+            <div class="text-2xl">📈</div>
+            <h3 class="font-display text-xl font-bold text-white">AI-Driven Marketing</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Meta and Google Ads campaigns where AI handles creative variants, audience testing and copy iteration — measured with GA4 so every taka of budget is accountable to data.</p>
+            <p class="text-sm text-fuchsia-300" style="font-family:'Hind Siliguri',sans-serif">সহজ কথায়: AI আর ডেটা দিয়ে বিজ্ঞাপন চালাই, যাতে খরচের হিসাব পরিষ্কার থাকে।</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">Meta Ads</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">GA4</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] font-mono text-zinc-300">SEO systems</span>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -1114,18 +1189,14 @@
 
   <!-- AI Chat Widget -->
   <button id="chatLauncher" type="button" onclick="toggleChat()" class="fixed bottom-5 right-5 z-[60] group flex items-center gap-2 p-1.5 sm:pl-2 sm:pr-4 sm:py-2 rounded-full bg-gradient-to-r from-[#4F8CFF] to-[#8B7BFF] text-white shadow-2xl shadow-[#4F8CFF]/40 hover:scale-105 transition-transform focus:outline-none" aria-label="Chat with Rasel's AI assistant">
-    <span class="relative w-9 h-9 rounded-full overflow-hidden border-2 border-white/70">
-      <img src="assets/rasel-mia.jpeg" alt="" class="w-full h-full object-cover" />
-    </span>
+    <span class="relative w-9 h-9 rounded-full bg-white/20 border-2 border-white/70 flex items-center justify-center"><span class="font-display font-extrabold text-white text-base leading-none">R</span></span>
     <span class="hidden sm:inline text-xs font-bold">Ask Rasel's AI</span>
     <span class="absolute -top-1 -right-1 w-3.5 h-3.5 rounded-full bg-emerald-400 border-2 border-[#070707]"></span>
   </button>
 
   <div id="chatPanel" class="fixed z-[70] inset-x-0 bottom-0 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:w-[390px] h-[85vh] sm:h-[600px] max-h-[100dvh] hidden flex-col rounded-t-3xl sm:rounded-3xl bg-[#0c0c10] border border-white/[0.1] shadow-2xl shadow-black/70 overflow-hidden" role="dialog" aria-label="AI assistant chat">
     <div class="relative p-4 border-b border-white/[0.08] bg-gradient-to-r from-[#4F8CFF]/20 via-[#8B7BFF]/15 to-[#C084FC]/20 flex items-center gap-3">
-      <div class="relative w-10 h-10 rounded-full overflow-hidden border border-[#4F8CFF]/50">
-        <img src="assets/rasel-mia.jpeg" alt="" class="w-full h-full object-cover" />
-      </div>
+      <div class="relative w-10 h-10 rounded-full bg-gradient-to-br from-violet-600 via-fuchsia-600 to-amber-500 border border-fuchsia-400/50 flex items-center justify-center"><span class="font-display font-extrabold text-white text-lg leading-none">R</span></div>
       <div class="flex-1">
         <div class="text-sm font-bold text-white">Rasel AI Assistant</div>
         <div class="text-[11px] text-zinc-400 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Online · replies in Bangla or English</div>
@@ -1505,6 +1576,60 @@
         card.classList.remove('cursor-pointer');
       });
     });
+  </script>
+  <style>
+    .ai-caret { display:inline-block; width:8px; height:1.05em; margin-left:2px; vertical-align:text-bottom; background:#E879F9; animation: aiBlink 0.85s steps(1) infinite; }
+    @keyframes aiBlink { 0%,55% { opacity:1; } 56%,100% { opacity:0; } }
+    .skill-bar { width:0; transition:width 1.4s cubic-bezier(.22,.8,.3,1); }
+    .ai-card { transition:transform .35s ease, border-color .35s ease; }
+    .ai-card:hover { transform:translateY(-5px); border-color:rgba(217,70,239,.45); }
+    .text-gradient { background-size:200% 100%; animation:gradShift 5s ease-in-out infinite alternate; }
+    @keyframes gradShift { from { background-position:0% 50%; } to { background-position:100% 50%; } }
+  </style>
+  <script>
+    (function () {
+      var lines = [
+        ['prompt.engineer("viral Bangla tech reel")', '✓ hook + script + scenes generated'],
+        ['agent.automate("daily content pipeline")', '✓ posts scheduled — 24/7 system online'],
+        ['video.generate("product ad, vertical 9:16")', '✓ render complete — voice, music, captions synced'],
+        ['ads.optimize("Meta Ads + GA4 tracking")', '✓ budget reallocated to winning creative']
+      ];
+      var el = document.getElementById('aiTypeLine');
+      var res = document.getElementById('aiTypeResult');
+      if (el && res) {
+        var li = 0, ci = 0, deleting = false;
+        (function tick() {
+          var line = lines[li][0];
+          if (!deleting) {
+            ci++;
+            el.textContent = line.slice(0, ci);
+            if (ci === line.length) {
+              res.textContent = lines[li][1];
+              deleting = true;
+              setTimeout(tick, 2100);
+              return;
+            }
+            setTimeout(tick, 34 + Math.random() * 40);
+          } else {
+            ci -= 3;
+            if (ci <= 0) { ci = 0; deleting = false; li = (li + 1) % lines.length; }
+            el.textContent = line.slice(0, Math.max(ci, 0));
+            setTimeout(tick, 16);
+          }
+        })();
+      }
+      var bars = document.querySelectorAll('.skill-bar');
+      if (bars.length && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.style.width = e.target.dataset.w + '%'; io.unobserve(e.target); }
+          });
+        }, { threshold: 0.4 });
+        bars.forEach(function (b) { io.observe(b); });
+      } else {
+        bars.forEach(function (b) { b.style.width = b.dataset.w + '%'; });
+      }
+    })();
   </script>
 </body>
 </html>
