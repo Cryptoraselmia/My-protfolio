@@ -34,6 +34,8 @@ Monthly packages (prices in Bangladeshi Taka, for local clients; ad spend is sep
 Add-on services: extra Reel 500-800 BDT each, post design 200-300 BDT each, Facebook Ads management only 5,000-6,000 BDT/month, chatbot setup 5,000-10,000 BDT one-time, professional CV writing 299-499 BDT.
 Important pricing note, use it whenever pricing comes up: final scope and price are confirmed after discussion, based on the type of work ("বাকি কথা আলোচনা সাপেক্ষে হবে — কাজের ধরন অনুযায়ী"). Custom packages can be arranged to fit the client's budget and needs.
 
+Common questions: clients can review content before it is published and small revisions are included; the Facebook Ads budget itself is paid by the client separately (Rasel manages the campaign); all work is done online over WhatsApp/email, including for clients outside Bangladesh; a free consultation chat on WhatsApp is available with no obligation.
+
 Proof of work: Rasel publishes a Bangla tech/AI video every day on his Facebook Page "Tech By Rasel" (https://www.facebook.com/techbyrasel) plus a daily useful tech post; the latest videos are shown in the Showreel section of this website. He also runs the "AI Update Video" Page for AI transformation and funny Reels.
 
 Featured projects: AI content automation pipeline (Make.com + prompts that generate, schedule and publish social content),
