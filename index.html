@@ -942,7 +942,7 @@
       <div class="text-center max-w-2xl mx-auto space-y-3 reveal">
         <p class="text-xs font-mono uppercase tracking-[0.3em] text-fuchsia-400">আমার কাজ দেখুন</p>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">Real Work, Published Daily</h2>
-        <p class="text-sm text-zinc-400">প্রতিদিন আমার Facebook পেজ <span class="text-white font-semibold">Tech By Rasel</span>-এ বাংলা টেক ভিডিও প্রকাশিত হয়। নিচের ভিডিওগুলোতে ক্লিক করলেই এখানেই চলবে।</p>
+        <p class="text-sm text-zinc-400">প্রতিদিন আমার Facebook পেজ <span class="text-white font-semibold">Tech By Rasel</span>-এ বাংলা টেক ভিডিও প্রকাশিত হয়। নিচের যেকোনো ভিডিওতে ক্লিক করলেই Facebook-এ চলতে শুরু করবে।</p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-5xl mx-auto">
@@ -1745,15 +1745,11 @@
     <span class="relative hidden sm:block pr-5 text-white font-bold text-sm" style="font-family:'Hind Siliguri',sans-serif">WhatsApp করুন</span>
   </a>
 
-  <!-- Showreel: click poster to load the Facebook video in place -->
+  <!-- Showreel: click poster to open the Reel on Facebook (embed player is unreliable for logged-out/mobile viewers) -->
   <script>
     document.querySelectorAll('.reel-card').forEach(function (card) {
       card.addEventListener('click', function () {
-        if (card.dataset.loaded) return;
-        card.dataset.loaded = '1';
-        var href = encodeURIComponent(card.dataset.reel);
-        card.innerHTML = '<iframe src="https://www.facebook.com/plugins/video.php?href=' + href + '&show_text=false&autoplay=true&width=360" class="absolute inset-0 w-full h-full" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>';
-        card.classList.remove('cursor-pointer');
+        window.open(card.dataset.reel, '_blank', 'noopener');
       });
     });
   </script>
