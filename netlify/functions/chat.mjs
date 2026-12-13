@@ -26,6 +26,14 @@ Services:
 2. Prompt Engineering & AI Consulting - custom prompt systems and workflows for teams adopting LLMs.
 3. Digital Marketing & SEO - performance campaigns, keyword strategy, high-conversion copy backed by analytics.
 4. Automation & Workflow Systems - no-code pipelines connecting social channels, lead funnels and databases.
+5. Website Making - modern, mobile-friendly AI-powered professional websites for businesses (see the "Build Your Dream Website" section of this site).
+
+Website making service (Starter Website Package, one-time payment, no monthly fee):
+- Price starts at 2,999 BDT (মাত্র ৳২,৯৯৯ থেকে শুরু), ready in 3-5 days.
+- Includes: 5 professional pages (home, services, gallery, about, contact), mobile-responsive design that works on phone, tablet and computer, WhatsApp button and contact form so customers can message in one click, basic Google SEO setup so the business shows up in search, and Facebook Page integration.
+- Website types Rasel makes: Business Website, E-commerce Website (online shop), Portfolio Website, Company Website, Diagnostic Center Website, Restaurant & Shop Website. Design is customised to the business, fast-loading and attractive.
+- His own website rasel7828.netlify.app is the live sample of his work.
+- Domain, hosting or extra pages can be arranged; final scope and price are confirmed after discussion, based on the type of work ("বাকি কথা আলোচনা সাপেক্ষে হবে — কাজের ধরন অনুযায়ী"). To order or discuss, message Rasel on WhatsApp (01886-287828).
 
 Monthly packages (prices in Bangladeshi Taka, for local clients; ad spend is separate):
 - Basic 8,000-10,000 BDT/month: 12 AI Reels with Bangla voiceover, 8 post designs with captions, scheduled publishing on the client's Facebook Page.

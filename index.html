@@ -566,6 +566,240 @@
       color: #1e293b;
     }
   </style>
+
+  <style id="muse-website-offer">
+    /* Website offer section (approved preview 2026-12-13) */
+    #website-offer{
+      --violet:#7c3aed; --fuchsia:#d946ef; --amber:#f59e0b;
+      --grad:linear-gradient(92deg,#7c3aed 0%,#d946ef 52%,#f59e0b 115%);
+      --grad-text:linear-gradient(92deg,#a78bfa 0%,#e879f9 48%,#fbbf24 100%);
+      background:linear-gradient(180deg,rgba(217,70,239,.10),rgba(124,58,237,.05) 55%,transparent);
+      color:#fff;
+    }
+    /* word-split animation wraps heading words in inline-block spans, which
+       breaks background-clip:text on the parent .grad span — repaint per word */
+    #website-offer h2 .grad .w{
+      background:var(--grad-text);background-size:180% 100%;
+      -webkit-background-clip:text;background-clip:text;color:transparent;
+    }
+    html.light #website-offer{ background:linear-gradient(180deg,rgba(217,70,239,.10),rgba(255,255,255,.4)); }
+    html.light #website-offer .head{ color:#0f172a; }
+    html.light #website-offer .sub{ color:#475569; }
+    html.light #website-offer .sub b{ color:#0f172a; }
+    html.light #website-offer .cta-sub{ color:#64748b; }
+    #website-offer{
+      .bn{font-family:'Hind Siliguri','Noto Sans Bengali',sans-serif}
+        &{padding:72px 16px 84px}
+        .wrap{max-width:1080px;margin:0 auto}
+        .head{text-align:center;max-width:680px;margin:0 auto 44px}
+        .eyebrow{
+          display:inline-block;padding:7px 18px;border-radius:999px;
+          background:linear-gradient(90deg,rgba(124,58,237,.32),rgba(217,70,239,.22),rgba(245,158,11,.18));
+          border:1px solid rgba(232,121,249,.55);color:#f0abfc;
+          font-size:13px;font-weight:700;letter-spacing:.02em;
+        }
+        h2{
+          font-family:'Syne','Hind Siliguri',sans-serif;font-weight:800;
+          font-size:clamp(2rem,6.4vw,3.4rem);line-height:1.08;letter-spacing:-.01em;
+          margin-top:18px;padding-bottom:18px;
+          background-image:linear-gradient(90deg,#7c3aed,#d946ef,#f59e0b);
+          background-repeat:no-repeat;background-size:120px 5px;background-position:50% 100%;
+        }
+        .grad{
+          background:var(--grad-text);background-size:180% 100%;
+          -webkit-background-clip:text;background-clip:text;color:transparent;
+          animation:grad-shift 6s ease-in-out infinite alternate;
+        }
+        @keyframes grad-shift{from{background-position:0% 50%}to{background-position:100% 50%}}
+        .sub{margin-top:16px;font-size:15.5px;line-height:1.75;color:#c9c4d8}
+        .sub b{color:#fff}
+
+        /* ---------- Offer card ---------- */
+        .card{
+          position:relative;border-radius:28px;overflow:hidden;
+          background:linear-gradient(165deg,rgba(124,58,237,.20),rgba(16,12,28,.94) 42%,rgba(32,16,42,.96));
+          border:1px solid rgba(217,70,239,.45);
+          box-shadow:0 28px 70px rgba(59,7,100,.5),inset 0 1px 0 rgba(255,255,255,.09);
+          padding:38px 30px 34px;
+        }
+        .card::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad)}
+        .badge{
+          position:absolute;top:22px;right:22px;z-index:5;
+          padding:7px 16px;border-radius:999px;background:var(--grad);color:#fff;
+          font-size:12.5px;font-weight:700;box-shadow:0 10px 26px rgba(217,70,239,.45);
+          transform:rotate(2deg);
+        }
+        .grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+        @media(min-width:860px){.grid{grid-template-columns:1.05fr .95fr;gap:44px}.card{padding:46px 46px 40px}}
+
+        /* ---------- CSS laptop + phone mockup ---------- */
+        .mock{position:relative;padding:6px 66px 26px 2px}
+        .laptop{position:relative}
+        .laptop-screen{
+          border:3px solid #2a2438;border-radius:16px 16px 4px 4px;overflow:hidden;
+          background:#0d0a1a;box-shadow:0 24px 50px rgba(0,0,0,.55);
+        }
+        .browser-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#171228;border-bottom:1px solid rgba(255,255,255,.07)}
+        .dot{width:9px;height:9px;border-radius:50%}
+        .url{
+          flex:1;margin-left:8px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.07);
+          font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#b7aed6;white-space:nowrap;overflow:hidden;
+        }
+        .site{
+          padding:22px 22px 20px;
+          background:
+            radial-gradient(300px 170px at 85% 0%,rgba(245,158,11,.28),transparent 65%),
+            radial-gradient(340px 200px at 5% 10%,rgba(217,70,239,.34),transparent 62%),
+            linear-gradient(160deg,#1c0f3d,#0d0a1a 70%);
+        }
+        .site-nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+        .site-logo{display:flex;align-items:center;gap:7px;font-family:'Syne',sans-serif;font-weight:800;font-size:13px}
+        .site-logo i{width:18px;height:18px;border-radius:6px;background:var(--grad);display:inline-block}
+        .site-links{display:flex;gap:12px}
+        .site-links span{width:30px;height:6px;border-radius:99px;background:rgba(255,255,255,.28)}
+        .site h4{font-family:'Syne','Hind Siliguri',sans-serif;font-weight:800;font-size:clamp(19px,4.6vw,27px);line-height:1.18}
+        .site p{margin-top:9px;font-size:12px;line-height:1.6;color:#c9c4d8;max-width:300px}
+        .site-btn{
+          display:inline-block;margin-top:15px;padding:9px 20px;border-radius:999px;
+          background:var(--grad);font-size:12px;font-weight:800;color:#fff;
+          box-shadow:0 10px 24px rgba(217,70,239,.45);
+        }
+        .site-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+        .site-cards div{
+          border-radius:12px;padding:12px 10px;background:rgba(255,255,255,.06);
+          border:1px solid rgba(232,121,249,.35);text-align:center;
+        }
+        .site-cards b{display:block;font-size:15px}
+        .site-cards span{font-size:9.5px;color:#b7aed6;line-height:1.4;display:block;margin-top:3px}
+        .laptop-base{
+          height:13px;margin:0 -14px;border-radius:0 0 16px 16px;
+          background:linear-gradient(180deg,#3a3350,#1c1729);
+          box-shadow:0 18px 34px rgba(0,0,0,.5);
+        }
+        .phone{
+          position:absolute;right:0;bottom:0;width:104px;z-index:4;
+          border:3px solid #2a2438;border-radius:22px;overflow:hidden;background:#0d0a1a;
+          box-shadow:0 26px 48px rgba(0,0,0,.6);
+        }
+        .phone-notch{height:14px;display:flex;justify-content:center;align-items:center;background:#171228}
+        .phone-notch i{width:34px;height:5px;border-radius:99px;background:rgba(255,255,255,.25)}
+        .phone-body{
+          padding:13px 11px 14px;
+          background:
+            radial-gradient(150px 110px at 90% 0%,rgba(245,158,11,.3),transparent 65%),
+            radial-gradient(170px 130px at 0% 15%,rgba(217,70,239,.36),transparent 62%),
+            linear-gradient(165deg,#1c0f3d,#0d0a1a 72%);
+        }
+        .phone-body h5{font-family:'Syne','Hind Siliguri',sans-serif;font-weight:800;font-size:13.5px;line-height:1.25}
+        .phone-line{height:6px;border-radius:99px;background:rgba(255,255,255,.26);margin-top:9px}
+        .phone-line.short{width:62%}
+        .phone-btn{
+          margin-top:12px;padding:8px 2px;border-radius:999px;text-align:center;white-space:nowrap;
+          background:#25D366;color:#fff;font-size:9.5px;font-weight:800;
+          box-shadow:0 8px 20px rgba(37,211,102,.45);
+        }
+        .phone-chip{
+          margin-top:10px;padding:7px 8px;border-radius:10px;text-align:center;
+          background:rgba(255,255,255,.07);border:1px solid rgba(232,121,249,.4);
+          font-size:9.5px;color:#e9d5ff;line-height:1.45;
+        }
+        .float-badge{
+          position:absolute;left:2px;bottom:2px;z-index:5;
+          padding:8px 15px;border-radius:999px;background:rgba(13,10,26,.92);
+          border:1.5px solid rgba(245,158,11,.75);color:#fcd34d;
+          font-size:12px;font-weight:700;box-shadow:0 12px 28px rgba(0,0,0,.5);
+        }
+
+        /* ---------- Offer details ---------- */
+        .pkg-kicker{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#e879f9}
+        .pkg-name{font-family:'Syne','Hind Siliguri',sans-serif;font-weight:800;font-size:clamp(1.55rem,4.6vw,2.1rem);margin-top:7px;line-height:1.2}
+        .price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin-top:18px}
+        .price{font-family:'Syne','Hind Siliguri',sans-serif;font-weight:800;font-size:clamp(2rem,6vw,2.7rem);line-height:1}
+        .price-note{font-size:13px;color:#b7aed6}
+        .delivery{
+          display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+          padding:9px 16px;border-radius:999px;font-size:13.5px;font-weight:600;color:#fde68a;
+          background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.5);
+        }
+        ul.check{list-style:none;margin-top:24px;display:grid;gap:14px}
+        ul.check li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;line-height:1.55;color:#e7e2f4}
+        ul.check li b{color:#fff}
+        .tick{
+          flex-shrink:0;width:24px;height:24px;border-radius:50%;margin-top:1px;
+          display:flex;align-items:center;justify-content:center;
+          background:linear-gradient(135deg,#059669,#34d399);color:#fff;
+          font-size:13px;font-weight:800;box-shadow:0 6px 16px rgba(52,211,153,.4);
+        }
+        .cta{
+          display:flex;align-items:center;justify-content:center;gap:11px;
+          margin-top:30px;padding:18px 26px;border-radius:999px;text-decoration:none;
+          background:linear-gradient(92deg,#1ebe5d,#25D366 55%,#4be07f);
+          color:#fff;font-size:17px;font-weight:800;
+          box-shadow:0 18px 40px rgba(37,211,102,.42),inset 0 1px 0 rgba(255,255,255,.35);
+        }
+        .cta svg{width:24px;height:24px;fill:#fff;flex-shrink:0}
+        .cta-sub{text-align:center;margin-top:11px;font-size:12.5px;color:#a79fc0}
+        .offer-line{text-align:center;margin-top:26px;font-size:15px;font-weight:700;color:#fcd34d}
+        .offer-line + .cta{margin-top:14px}
+        .closing{
+          text-align:center;margin-top:18px;font-family:'Syne','Hind Siliguri',sans-serif;
+          font-weight:800;font-size:clamp(1.25rem,4.4vw,1.7rem);line-height:1.35;
+        }
+
+        /* ---------- Website types + features ---------- */
+        .divider{height:1px;margin:40px 0 30px;background:linear-gradient(90deg,transparent,rgba(232,121,249,.55),rgba(245,158,11,.55),transparent)}
+        .block-title{
+          text-align:center;font-family:'Syne','Hind Siliguri',sans-serif;font-weight:800;
+          font-size:clamp(1.3rem,4.6vw,1.8rem);line-height:1.3;
+        }
+        .block-sub{text-align:center;margin-top:8px;font-size:13.5px;color:#b7aed6}
+        .types{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:24px}
+        @media(min-width:700px){.types{grid-template-columns:repeat(3,1fr)}}
+        .type-chip{
+          display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:18px;
+          background:rgba(255,255,255,.05);border:1px solid rgba(232,121,249,.35);
+        }
+        .type-chip .ic{
+          flex-shrink:0;width:42px;height:42px;border-radius:13px;font-size:20px;
+          display:flex;align-items:center;justify-content:center;
+          background:linear-gradient(135deg,rgba(124,58,237,.5),rgba(217,70,239,.35) 55%,rgba(245,158,11,.35));
+          border:1px solid rgba(232,121,249,.5);
+        }
+        .type-chip b{display:block;font-size:14.5px;line-height:1.3}
+        .type-chip span{display:block;font-size:11.5px;color:#b7aed6;margin-top:2px;line-height:1.4}
+        .features{display:grid;grid-template-columns:1fr;gap:13px;margin-top:30px}
+        @media(min-width:700px){.features{grid-template-columns:1fr 1fr}}
+        .feat{
+          display:flex;gap:13px;align-items:flex-start;padding:17px 18px;border-radius:18px;
+          background:linear-gradient(140deg,rgba(124,58,237,.16),rgba(255,255,255,.03) 60%);
+          border:1px solid rgba(232,121,249,.3);
+        }
+        .feat .ic{font-size:23px;line-height:1.2;flex-shrink:0}
+        .feat b{display:block;font-size:15px;line-height:1.4}
+        .feat span{display:block;font-size:12.5px;color:#b7aed6;line-height:1.55;margin-top:3px}
+        .trust{
+          margin-top:26px;padding:16px 20px;border-radius:18px;text-align:center;
+          background:linear-gradient(120deg,rgba(124,58,237,.20),rgba(217,70,239,.12) 55%,rgba(245,158,11,.12));
+          border:1px dashed rgba(232,121,249,.55);
+          font-size:14.5px;line-height:1.7;color:#e9d5ff;
+        }
+        .trust a{color:#fbbf24;font-weight:800;text-decoration:none}
+        .note{
+          max-width:760px;margin:30px auto 0;border-radius:24px;padding:1.5px;background:var(--grad);
+        }
+        .note-inner{border-radius:23px;background:#0a0a10;padding:22px 24px;text-align:center}
+        .note-inner .big{font-size:16.5px;font-weight:700;line-height:1.65}
+        .note-inner .small{margin-top:7px;font-size:12.5px;line-height:1.7;color:#a79fc0}
+        @media(max-width:480px){
+          &{padding:52px 14px 64px}
+          .card{padding:52px 20px 28px}
+          .badge{top:16px;right:16px;font-size:11.5px;padding:6px 13px}
+          .mock{padding-right:52px}
+          .phone{width:92px}
+          .float-badge{font-size:11px;padding:7px 12px}
+        }
+    }
+  </style>
 </head>
 <body class="bg-[#070707] text-[#F5F5F5] selection:bg-[#4F8CFF]/20 selection:text-[#4F8CFF] transition-colors duration-300 font-sans min-h-screen overflow-x-hidden">
 
@@ -592,6 +826,7 @@
         <a href="#showreel" class="px-3 py-1 rounded-full text-xs font-medium text-zinc-300 hover:text-white transition-colors">Showreel</a>
         <a href="#services" class="px-3 py-1 rounded-full text-xs font-medium text-zinc-300 hover:text-white transition-colors">Services</a>
         <a href="#packages" class="px-3 py-1 rounded-full text-xs font-medium text-zinc-300 hover:text-white transition-colors">Packages</a>
+        <a href="#website-offer" class="px-3 py-1 rounded-full text-xs font-medium text-zinc-300 hover:text-white transition-colors">Website</a>
         <a href="#contact" class="px-3 py-1 rounded-full text-xs font-medium text-zinc-300 hover:text-white transition-colors">Contact</a>
       </nav>
 
@@ -626,6 +861,7 @@
         <a href="#showreel" onclick="toggleMenu()" class="px-3 py-2 rounded-lg text-sm text-zinc-300 hover:text-white">Showreel</a>
         <a href="#services" onclick="toggleMenu()" class="px-3 py-2 rounded-lg text-sm text-zinc-300 hover:text-white">Services</a>
         <a href="#packages" onclick="toggleMenu()" class="px-3 py-2 rounded-lg text-sm text-zinc-300 hover:text-white">Packages</a>
+        <a href="#website-offer" onclick="toggleMenu()" class="px-3 py-2 rounded-lg text-sm text-zinc-300 hover:text-white">Website</a>
         <a href="#gallery" onclick="toggleMenu()" class="px-3 py-2 rounded-lg text-sm text-zinc-300 hover:text-white">Gallery</a>
         <a href="#contact" onclick="toggleMenu()" class="px-3 py-2 rounded-lg text-sm text-zinc-300 hover:text-white">Contact</a>
       </div>
@@ -1139,6 +1375,120 @@
     </div>
   </section>
 
+
+
+  <!-- Website Offer Section -->
+  <section id="website-offer" class="relative z-10 border-t border-white/[0.06]">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow bn">🌐 নতুন সার্ভিস · ওয়েবসাইট তৈরি</p>
+        <h2>Build Your Dream <span class="grad">Website</span></h2>
+        <p class="sub bn">🚀 <b>আপনার ব্যবসার জন্য একটি প্রফেশনাল ওয়েবসাইট তৈরি করুন!</b><br>ব্যবসাকে অনলাইনে আরও পরিচিত ও বিশ্বাসযোগ্য করে তুলতে চান? আমি তৈরি করে দিচ্ছি আধুনিক ও আকর্ষণীয় <b>AI-Powered Professional Website</b>।</p>
+      </div>
+  
+      <div class="card reveal">
+        <div class="badge bn">🔥 বিশেষ অফার</div>
+        <div class="grid">
+  
+          <!-- CSS laptop + phone mockup -->
+          <div class="mock" aria-hidden="true">
+            <div class="laptop">
+              <div class="laptop-screen">
+                <div class="browser-bar">
+                  <span class="dot" style="background:#f87171"></span>
+                  <span class="dot" style="background:#fbbf24"></span>
+                  <span class="dot" style="background:#34d399"></span>
+                  <span class="url">🔒 www.yourbusiness.com</span>
+                </div>
+                <div class="site">
+                  <div class="site-nav">
+                    <div class="site-logo"><i></i>Your Business</div>
+                    <div class="site-links"><span></span><span></span><span></span></div>
+                  </div>
+                  <h4 class="bn">আপনার ব্যবসা এখন <span class="grad">অনলাইনে!</span></h4>
+                  <p class="bn">কাস্টমার Google-এ খুঁজলেই পেয়ে যাবে আপনার দোকান, সার্ভিস আর ফোন নম্বর।</p>
+                  <span class="site-btn bn">অর্ডার করুন →</span>
+                  <div class="site-cards">
+                    <div><b>🛍️</b><span class="bn">পণ্য ও সার্ভিস</span></div>
+                    <div><b>⭐</b><span class="bn">কাস্টমার রিভিউ</span></div>
+                    <div><b>📞</b><span class="bn">সরাসরি কল</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="laptop-base"></div>
+            </div>
+            <div class="phone">
+              <div class="phone-notch"><i></i></div>
+              <div class="phone-body">
+                <h5 class="bn">আপনার ব্যবসা <span class="grad">অনলাইনে!</span></h5>
+                <div class="phone-line"></div>
+                <div class="phone-line short"></div>
+                <div class="phone-btn bn">WhatsApp করুন</div>
+                <div class="phone-chip bn">📱 মোবাইলে পারফেক্ট ডিজাইন</div>
+              </div>
+            </div>
+            <div class="float-badge bn">✅ ১০০% মোবাইল ফ্রেন্ডলি</div>
+          </div>
+  
+          <!-- Offer details -->
+          <div>
+            <p class="pkg-kicker">Starter Website Package</p>
+            <h3 class="pkg-name bn">স্টার্টার ওয়েবসাইট প্যাকেজ</h3>
+            <div class="price-row">
+              <span class="price bn">মাত্র <span class="grad">৳২,৯৯৯</span> থেকে শুরু</span>
+              <span class="price-note bn">এককালীন · কোনো মাসিক ফি নেই</span>
+            </div>
+            <div class="delivery bn">⏱️ মাত্র ৩–৫ দিনেই ওয়েবসাইট রেডি</div>
+  
+            <ul class="check bn">
+              <li><span class="tick">✓</span><span><b>৫টি প্রফেশনাল পেজ</b> — হোম, সার্ভিস, গ্যালারি, আমাদের সম্পর্কে, যোগাযোগ</span></li>
+              <li><span class="tick">✓</span><span><b>মোবাইলে পারফেক্ট ডিজাইন</b> — ফোন, ট্যাব, কম্পিউটার সব স্ক্রিনে সুন্দর</span></li>
+              <li><span class="tick">✓</span><span><b>WhatsApp বাটন ও Contact Form</b> — কাস্টমার এক ক্লিকেই মেসেজ করবে</span></li>
+              <li><span class="tick">✓</span><span><b>Google-এ খুঁজে পাওয়ার SEO সেটআপ</b> — সার্চে আপনার ব্যবসা উঠে আসবে</span></li>
+              <li><span class="tick">✓</span><span><b>Facebook পেজ যুক্ত করা</b> — পেজ আর ওয়েবসাইট একসাথে চলবে</span></li>
+            </ul>
+  
+            <p class="offer-line bn">🔥 বিশেষ অফার চলছে — আপনার পছন্দের ওয়েবসাইট তৈরি করতে আজই যোগাযোগ করুন!</p>
+            <a class="cta bn" href="https://wa.me/8801886287828?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%20Rasel%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%B0%20%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF%20%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%9F%20%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%20%28%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%20%E0%A7%B3%E0%A7%A8%2C%E0%A7%AF%E0%A7%AF%E0%A7%AF%20%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87%20%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81%20%E0%A6%85%E0%A6%AB%E0%A6%BE%E0%A6%B0%29%E0%A5%A4%20%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%3A" target="_blank" rel="noopener">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.9 5 2.4 7L5 28l6.3-1.4c1.4.8 3 1.2 4.7 1.2 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm5.9 16.9c-.3.8-1.6 1.6-2.2 1.6-.6.1-1.3.3-4.3-.9-3.6-1.5-5.9-5-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.8-.5.6c-.2.2-.3.4-.1.8.2.4 1 1.7 2.2 2.7 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.2.9-.1l1.2-1.4c.3-.4.6-.3 1-.2l2.7 1.3c.4.2.7.3.8.5 0 .1 0 .9-.3 1.7z"/></svg>
+              WhatsApp-এ অর্ডার করুন
+            </a>
+            <p class="cta-sub bn">ক্লিক করলেই মেসেজ তৈরি থাকবে — শুধু পাঠিয়ে দিন</p>
+            <p class="closing bn">আপনার ব্যবসা এবার হোক <span class="grad">ডিজিটাল!</span> 🚀</p>
+  
+            <div class="trust bn">👀 আমার নিজের ওয়েবসাইটটাই নমুনা — <a href="https://rasel7828.netlify.app" target="_blank" rel="noopener">rasel7828.netlify.app</a><br>আপনারটাও এমনই সুন্দর করে বানিয়ে দেব, ইনশাআল্লাহ।</div>
+          </div>
+  
+        </div>
+  
+        <div class="divider"></div>
+        <h3 class="block-title bn">কোন ধরনের ওয়েবসাইট <span class="grad">বানিয়ে দিই?</span></h3>
+        <p class="block-sub bn">আপনার ব্যবসা যেমনই হোক — মানানসই ওয়েবসাইট তৈরি করে দেব</p>
+        <div class="types">
+          <div class="type-chip"><span class="ic">💼</span><div><b>Business Website</b><span class="bn">ব্যবসার ওয়েবসাইট</span></div></div>
+          <div class="type-chip"><span class="ic">🛒</span><div><b>E-commerce Website</b><span class="bn">অনলাইন দোকান</span></div></div>
+          <div class="type-chip"><span class="ic">🎨</span><div><b>Portfolio Website</b><span class="bn">নিজের পরিচিতি ও কাজ</span></div></div>
+          <div class="type-chip"><span class="ic">🏢</span><div><b>Company Website</b><span class="bn">কোম্পানির ওয়েবসাইট</span></div></div>
+          <div class="type-chip"><span class="ic">🏥</span><div><b>Diagnostic Center</b><span class="bn">ডায়াগনস্টিক সেন্টার</span></div></div>
+          <div class="type-chip"><span class="ic">🍽️</span><div><b>Restaurant &amp; Shop</b><span class="bn">রেস্টুরেন্ট ও দোকান</span></div></div>
+        </div>
+  
+        <div class="features bn">
+          <div class="feat"><span class="ic">🌐</span><div><b>আধুনিক ডিজাইন ও মোবাইল ফ্রেন্ডলি</b><span>দেখতে প্রফেশনাল, ব্যবহারে সহজ — কাস্টমারের আস্থা বাড়বে</span></div></div>
+          <div class="feat"><span class="ic">⚡</span><div><b>দ্রুত লোডিং ও আকর্ষণীয় লেআউট</b><span>পেজ খুলবে ঝটপট, কাস্টমার বিরক্ত হয়ে ফিরে যাবে না</span></div></div>
+          <div class="feat"><span class="ic">📱</span><div><b>সব ডিভাইসে ব্যবহারযোগ্য</b><span>মোবাইল, ট্যাব ও কম্পিউটার — সব স্ক্রিনেই পারফেক্ট</span></div></div>
+          <div class="feat"><span class="ic">🎯</span><div><b>প্রয়োজন অনুযায়ী কাস্টম ডিজাইন</b><span>আপনার ব্যবসার ধরন বুঝে সাজানো, তৈরি ছাঁচে ফেলা নয়</span></div></div>
+        </div>
+      </div>
+  
+      <div class="note reveal">
+        <div class="note-inner">
+          <p class="big bn">বাকি কথা আলোচনা সাপেক্ষে হবে — কাজের ধরন অনুযায়ী। 🤝</p>
+          <p class="small bn">ডোমেইন, হোস্টিং বা বেশি পেজ লাগলে সেটাও সাজিয়ে দেওয়া যাবে। আপনার প্রয়োজন অনুযায়ী প্যাকেজ ঠিক করে নেওয়া যাবে — শুধু WhatsApp-এ মেসেজ করুন।</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- How I Work Section -->
   <section id="process" class="relative z-10 py-24 px-4 sm:px-6 lg:px-8 border-t border-white/[0.06] bg-[#09090b]/50">
